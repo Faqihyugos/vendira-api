@@ -1,0 +1,12 @@
+{
+  "version": 2,
+  "dgSpecHash": "LnoN8nlXrTA=",
+  "success": true,
+  "projectFilePath": "/Users/administrator/Documents/projects/vendira-api/Vendira.Api/Vendira.Api.csproj",
+  "expectedPackageFiles": [
+    "/Users/administrator/.nuget/packages/microsoft.aspnetcore.openapi/10.0.1/microsoft.aspnetcore.openapi.10.0.1.nupkg.sha512",
+    "/Users/administrator/.nuget/packages/microsoft.openapi/2.0.0/microsoft.openapi.2.0.0.nupkg.sha512",
+    "/Users/administrator/.nuget/packages/scalar.aspnetcore/2.12.46/scalar.aspnetcore.2.12.46.nupkg.sha512"
+  ],
+  "logs": []
+}
